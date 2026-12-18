@@ -24,6 +24,30 @@ The folder and JSON file are created automatically the first time you add a task
 - Python 3
 - No external libraries required
 
+## Installation
+
+This project does not need a package install step.
+
+1. Clone or download the repository.
+2. Open a terminal in the project root.
+3. Run the CLI with Python:
+
+	- `python3 task_cli.py list`
+
+Optional: make the scripts executable so you can run them directly:
+
+- `chmod +x task_cli.py`
+- `chmod +x task-cli`
+- `./task-cli list`
+
+To run `task-cli` from anywhere, create a symlink in a folder that is already on your `PATH`, such as `~/.local/bin`:
+
+- `ln -s /home/stefodan21/vsprojects/Python-taskcli/task-cli ~/.local/bin/task-cli`
+
+After that, you can type:
+
+- `task-cli list`
+
 ## Usage
 
 Run commands from the project root:
